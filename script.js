@@ -34,6 +34,17 @@ $(document).ready(function() {
             $("#recipeForm")[0].reset();
         }
 
+        // Change Event
+        $("#category").on("change", function() {
+
+        let selectedCategory = $(this).val();
+
+        $("#categoryMessage")
+            .text("You selected: " + selectedCategory)
+            .css("color", "#C9A66B");
+
+});
+
     });
 
 });
