@@ -43,7 +43,14 @@ $(document).ready(function() {
             .text("You selected: " + selectedCategory)
             .css("color", "#C9A66B");
 
-});
+        });
+
+        // Focus Event
+        $("#yourname, #recipename, #ingredients, #instruction").on("focus", function() {
+
+        $(this).css("border", "2px solid #C9A66B");
+
+        });
 
     });
 
