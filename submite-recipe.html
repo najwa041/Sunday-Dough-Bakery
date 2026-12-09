@@ -24,25 +24,27 @@
             <h2 class="sharerecipe">Submite Your Recipe</h2>
             <p class="aftershare">Share your homemade favorites with our community.</p>
             <div class="form">
-            <form>
+            <form  id="recipeForm" novalidate >
                 <label for="yourname">Your Name:</label><br>
                 <input type="text" id="yourname" name="yourname"/><br><br>
                 <label for="recipename">Recipe Name</label><br>
                 <input type="text" id="recipename" name="recipename"/><br><br>
                 <label for="category">Recipe Category:</label><br>
                     <select name="category" id="category">
-                    <option value="toyota">Cookies</option>
-                    <option value="honda">Cakes</option>
-                    <option value="mercedes">Breads</option>
-                    <option value="bmw">Pastries</option>
-                    <option value="mercedes">Sweet Rolls</option>
-                    <option value="bmw">Muffins & Cupcakes</option>
+                        <option value="">Select a category</option>
+                        <option value="cookies">Cookies</option>
+                        <option value="cakes">Cakes</option>
+                        <option value="breads">Breads</option>
+                        <option value="pastries">Pastries</option>
+                        <option value="sweet-rolls">Sweet Rolls</option>
+                        <option value="muffins">Muffins & Cupcakes</option>
                     </select><br><br>
                 <label for="ingredients">Ingredients:</label><br>
                 <textarea id="ingredients" name="ingredients" rows="10" cols="50"></textarea><br><br>
                 <label for="instruction">Instruction: </label><br>
                 <textarea id="instruction" name="instruction" rows="15" cols="50"></textarea><br><br>
                 <button type="submit" class="buttonsubmit">Submit Recipe →</button>
+                <p id="formMessage"></p>
 
 
 
